@@ -1,0 +1,11 @@
+# servidor para web 
+flask 
+
+# API de whatsapp
+twilio
+
+# base de datos
+psycopg2-binary
+ 
+# manejo de variables de entorno
+python-dotenv
